@@ -8,6 +8,8 @@
 animecix.tv##.comments
 animecix.tv##.reactions
 animecix.tv##.ng-star-inserted.comment-tab
+animecix.tv##.comment-tab
+animecix.tv##.mdc-tab-indicator--active.mdc-tab--active.mat-focus-indicator.mat-mdc-tab.mdc-tab
 
 ! ===== Actions =====
 animecix.tv##.actions-right
