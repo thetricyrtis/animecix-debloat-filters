@@ -1,101 +1,27 @@
-! Title: AnimeciX Interface Debloat
-! Selectors identified in static Angular templates; not verified against the live DOM.
+! Title: AnimeciX Debloat Filters
+! Cosmetic filters for AnimeciX
 
-! ===== General =====
+! ===== Comments and Reactions =====
+animecix.tv##.comments
+animecix.tv##.reactions
+animecix.tv##.ng-star-inserted.comment-tab
 
-! Ad containers across the site
-animecix.tv##ad-host
+! ===== Actions =====
+animecix.tv##.actions-right
 
-! Mobile app installation banner
-animecix.tv##app-install-banner
+! ===== Navigation =====
+animecix.tv###mat-tab-group-0-label-1
+animecix.tv##.mdc-tab-indicator--active.ng-star-inserted.mdc-tab--active.mat-focus-indicator.mat-mdc-tab.mdc-tab
 
-! Floating "What's New?" badge
-animecix.tv##whats-new-badge
+! ===== Footer =====
+animecix.tv##.site-footer
 
-
-! ===== Homepage =====
-
-! Membership invitation card for guests
-animecix.tv##guest-cta
-
-! Genre selection card ("What do you like to watch?")
-animecix.tv##cold-start
-
-! "While you were away" notification summary
-animecix.tv##while-away
-
-! Community forum topics and news
-animecix.tv##community-block
-
-! Community lists
-animecix.tv##community-lists
-
-! Weekly highlights
-animecix.tv##moments-week
-
-! Clips carousel (also appears on title pages)
-animecix.tv##clips-rail
-
-! Random anime picker / genre selector
-animecix.tv##what-to-watch
-
-! Decorative particle effects on seasonal posters
-animecix.tv##season-particles
-
-
-! ===== Title Pages =====
-
-! Title-specific decorative theme
-animecix.tv##title-theme
-
-! Season cards
-animecix.tv##title-page-container .modern-seasons-section
-
-! Keyword tags
-animecix.tv##title-tertiary-details .keywords-section
-
-! Tagline quotation
-animecix.tv##title-page-container .tagline
-
-! Similar title recommendations
-animecix.tv##related-titles-panel
-
-
-! ===== Title and Episode Pages =====
-
-! Current and next episode panel
-animecix.tv##current-next-episode-panel
-
-! Feature introduction tooltip
-animecix.tv##title-tertiary-details .feature-tip
-
-
-! ===== Optional Filters =====
-! Remove the leading "! " from a rule to enable it.
-
-! Site footer
-! animecix.tv##site-footer
-
-! Cookie notice (hiding it does not accept or reject cookies)
-! animecix.tv##cookie-notice
-
-! Live stream announcement banner
-! animecix.tv##live-now
-
-! Homepage Top 10 section
-! animecix.tv##homepage-top10
-
-! Editorial and personalized list carousels
-! animecix.tv##home-list-rail
-
-! Seasonal carousel
-! animecix.tv##season-band
-
-! Today's airing schedule
-! animecix.tv##today-strip
-
-! Watchlist selection deck
-! animecix.tv##watchlist-deck
-
-! "Near the finale" section
-! animecix.tv##near-finale
+! ===== Homepage Sections =====
+animecix.tv##today-strip.ng-star-inserted.hp-sec
+animecix.tv##latest-episodes.ng-star-inserted.hp-sec
+animecix.tv##.ng-star-inserted.hp-sec--lg.top10.hp-sec
+animecix.tv##home-list-rail.ng-star-inserted.hp-sec:nth-of-type(1)
+animecix.tv##season-band.ng-star-inserted.hp-sec--lg.hp-sec
+animecix.tv##home-list-rail.ng-star-inserted.hp-sec:nth-of-type(2)
+animecix.tv##home-list-rail.ng-star-inserted.hp-sec:nth-of-type(3)
+animecix.tv##.hp-page
