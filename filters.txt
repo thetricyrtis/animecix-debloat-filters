@@ -1,5 +1,8 @@
+
 ! Title: AnimeciX Debloat Filters
-! Cosmetic filters for AnimeciX
+! Description: Cosmetic filters for decluttering the AnimeciX interface.
+! Homepage, navigation and content section filters.
+! Optional filters are not included.
 
 ! ===== Comments and Reactions =====
 animecix.tv##.comments
@@ -12,11 +15,14 @@ animecix.tv##.actions-right
 ! ===== Navigation =====
 animecix.tv###mat-tab-group-0-label-1
 animecix.tv##.mdc-tab-indicator--active.ng-star-inserted.mdc-tab--active.mat-focus-indicator.mat-mdc-tab.mdc-tab
+animecix.tv###mat-tab-group-0-label-2
 
 ! ===== Footer =====
 animecix.tv##.site-footer
 
 ! ===== Homepage Sections =====
+animecix.tv##.hp-wrap.ng-star-inserted
+animecix.tv##.hp-page
 animecix.tv##today-strip.ng-star-inserted.hp-sec
 animecix.tv##latest-episodes.ng-star-inserted.hp-sec
 animecix.tv##.ng-star-inserted.hp-sec--lg.top10.hp-sec
@@ -24,4 +30,8 @@ animecix.tv##home-list-rail.ng-star-inserted.hp-sec:nth-of-type(1)
 animecix.tv##season-band.ng-star-inserted.hp-sec--lg.hp-sec
 animecix.tv##home-list-rail.ng-star-inserted.hp-sec:nth-of-type(2)
 animecix.tv##home-list-rail.ng-star-inserted.hp-sec:nth-of-type(3)
-animecix.tv##.hp-page
+
+! ===== Content Sections =====
+animecix.tv##.review-tab-container
+animecix.tv##.videos-section
+animecix.tv##.route-host > .ng-star-inserted > .ng-star-inserted
